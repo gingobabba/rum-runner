@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-01T09:09:16.205406+00:00",
+  "last_run": "2026-12-02T09:11:05.654709+00:00",
   "retailers": {
     "klwines": {
       "catalog": {
@@ -3125,6 +3125,18 @@
           "price": 168.5,
           "url": "https://www.bittersandbottles.com/products/bedford-park-guyana-10-year-single-barrel-rum",
           "first_seen": "2026-11-28T09:03:10.436283+00:00"
+        },
+        "hamilton-forbidden-island-20th-anniversary-blend-rum": {
+          "name": "Hamilton Forbidden Island 20th Anniversary Blend Rum",
+          "price": 38.5,
+          "url": "https://www.bittersandbottles.com/products/hamilton-forbidden-island-20th-anniversary-blend-rum",
+          "first_seen": "2026-12-02T09:09:33.603519+00:00"
+        },
+        "ron-pelacanas-smugglers-cove-x-b-b-single-barrel-rum": {
+          "name": "Ron Pelaca\u00f1as Smuggler's Cove x B&B Single Barrel Rum",
+          "price": 80.0,
+          "url": "https://www.bittersandbottles.com/products/ron-pelacanas-smugglers-cove-x-b-b-single-barrel-rum",
+          "first_seen": "2026-12-02T09:09:33.603566+00:00"
         }
       }
     },
