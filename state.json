@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-02T09:11:05.654709+00:00",
+  "last_run": "2026-12-03T09:12:42.674244+00:00",
   "retailers": {
     "klwines": {
       "catalog": {
@@ -4809,6 +4809,18 @@
           "price": 89.99,
           "url": "https://potomacwines.com/en-gb/product/Caballito-Cerrero-Chato-Blanco-46",
           "first_seen": "2026-11-29T09:04:41.719548+00:00"
+        },
+        "Habitation-Velier-Last-Ward-2007-Rum": {
+          "name": "Habitation Velier Last Ward 2007 Pure Single Rum",
+          "price": 499.99,
+          "url": "https://potomacwines.com/en-gb/product/Habitation-Velier-Last-Ward-2007-Rum",
+          "first_seen": "2026-12-03T09:11:35.420701+00:00"
+        },
+        "Habitation-Velier-Forsyths-WP-151-Rum": {
+          "name": "Habitation Velier Forsyths WP 151 Proof Single Jamaican White Rum",
+          "price": 119.99,
+          "url": "https://potomacwines.com/en-gb/product/Habitation-Velier-Forsyths-WP-151-Rum",
+          "first_seen": "2026-12-03T09:11:36.296103+00:00"
         }
       }
     },
@@ -5260,7 +5272,7 @@
         },
         "53831": {
           "name": "Pa'lante Blanco Mexican Rum                               ...",
-          "price": 0.0,
+          "price": 27.96,
           "url": "https://www.astorwines.com/item/53831",
           "first_seen": "2026-04-05T01:36:26.603166+00:00"
         },
@@ -5355,7 +5367,7 @@
           "first_seen": "2026-04-05T01:36:26.603271+00:00"
         },
         "21772": {
-          "name": "Rhum J.M VSOP",
+          "name": "Rhum J.M VSOP                                             ...",
           "price": 55.96,
           "url": "https://www.astorwines.com/item/21772",
           "first_seen": "2026-04-05T01:36:26.603276+00:00"
