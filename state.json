@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-15T09:20:24.953029+00:00",
+  "last_run": "2026-12-16T09:21:05.529385+00:00",
   "retailers": {
     "klwines": {
       "catalog": {
@@ -1820,7 +1820,7 @@
         },
         "two-james-doctor-bird-coconut-rum": {
           "name": "Two James Doctor Bird 'Coco Atoll' Coconut Rum",
-          "price": 41.5,
+          "price": 44.5,
           "url": "https://www.bittersandbottles.com/products/two-james-doctor-bird-coconut-rum",
           "first_seen": "2026-04-04T06:38:08.456578+00:00"
         },
@@ -2102,7 +2102,7 @@
         },
         "two-james-doctor-bird-pineapple-rum": {
           "name": "Doctor Bird Navy Strength Pineapple Rum",
-          "price": 41.5,
+          "price": 44.5,
           "url": "https://www.bittersandbottles.com/products/two-james-doctor-bird-pineapple-rum",
           "first_seen": "2026-04-04T06:45:23.714945+00:00"
         },
@@ -2594,7 +2594,7 @@
         },
         "two-james-doctor-bird-jamaica-rum": {
           "name": "Doctor Bird Jamaica Rum",
-          "price": 41.5,
+          "price": 39.5,
           "url": "https://www.bittersandbottles.com/products/two-james-doctor-bird-jamaica-rum",
           "first_seen": "2026-04-04T06:45:33.202419+00:00"
         },
