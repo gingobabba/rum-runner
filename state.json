@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-18T09:22:16.426373+00:00",
+  "last_run": "2026-12-19T09:22:57.157533+00:00",
   "retailers": {
     "klwines": {
       "catalog": {
@@ -1922,7 +1922,7 @@
         },
         "planteray-sealander-blended-rum": {
           "name": "Planteray 'Sealander' Blended Rum",
-          "price": 41.5,
+          "price": 46.5,
           "url": "https://www.bittersandbottles.com/products/planteray-sealander-blended-rum",
           "first_seen": "2026-04-04T06:45:21.569967+00:00"
         },
@@ -3137,6 +3137,12 @@
           "price": 80.0,
           "url": "https://www.bittersandbottles.com/products/ron-pelacanas-smugglers-cove-x-b-b-single-barrel-rum",
           "first_seen": "2026-12-02T09:09:33.603566+00:00"
+        },
+        "ak-zanj-8-year-haitian-rum": {
+          "name": "Ak Zanj 8 Year Haitian Rum",
+          "price": 38.5,
+          "url": "https://www.bittersandbottles.com/products/ak-zanj-8-year-haitian-rum",
+          "first_seen": "2026-12-19T09:22:40.148380+00:00"
         }
       }
     },
@@ -4887,6 +4893,12 @@
           "price": 89.99,
           "url": "https://potomacwines.com/en-gb/product/Corazon-Expresiones-Weller-CYPB-Anejo",
           "first_seen": "2026-12-17T09:21:25.004912+00:00"
+        },
+        "Kilchoman-The-Goat-Lunar-New-Year-2027-Single-Malt": {
+          "name": "Kilchoman The Goat Lunar New Year 2027 Single Malt",
+          "price": 104.99,
+          "url": "https://potomacwines.com/en-gb/product/Kilchoman-The-Goat-Lunar-New-Year-2027-Single-Malt",
+          "first_seen": "2026-12-19T09:22:43.361523+00:00"
         }
       }
     },
