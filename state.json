@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-28T09:28:55.941664+00:00",
+  "last_run": "2026-12-29T09:29:33.590996+00:00",
   "retailers": {
     "klwines": {
       "catalog": {
@@ -4923,6 +4923,102 @@
           "price": 59.99,
           "url": "https://potomacwines.com/en-gb/product/Alambique-Serrano-3-Anos-3rd-Edition-Rum",
           "first_seen": "2026-12-23T09:25:10.729223+00:00"
+        },
+        "Alambique-Serrano-3-Anos-Single-Cask-144": {
+          "name": "Alambique Serrano 3 Anos Single Cask #144 Oaxacan Rum",
+          "price": 99.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/Alambique-Serrano-3-Anos-Single-Cask-144",
+          "first_seen": "2026-12-29T09:29:21.466665+00:00"
+        },
+        "Alambique-Serrano-3-Anos-Single-Cask-268": {
+          "name": "Alambique Serrano 3 Anos Single Cask #268 Oaxacan Rum",
+          "price": 79.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/Alambique-Serrano-3-Anos-Single-Cask-268",
+          "first_seen": "2026-12-29T09:29:21.466688+00:00"
+        },
+        "alambique-serrano-cartier-30-single-origin-oaxacan-rum": {
+          "name": "Alambique Serrano Cartier 30 Single Origin Oaxacan Rum",
+          "price": 64.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/alambique-serrano-cartier-30-single-origin-oaxacan-rum",
+          "first_seen": "2026-12-29T09:29:21.466697+00:00"
+        },
+        "appleton-estate-signature-blend": {
+          "name": "Appleton Estate Signature Blend",
+          "price": 24.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/appleton-estate-signature-blend",
+          "first_seen": "2026-12-29T09:29:21.466711+00:00"
+        },
+        "bacardi-gold-rum-750ml": {
+          "name": "Bacardi Gold Rum 750ml",
+          "price": 14.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/bacardi-gold-rum-750ml",
+          "first_seen": "2026-12-29T09:29:21.466718+00:00"
+        },
+        "bacardi-reserva-8-anos-rum": {
+          "name": "Bacardi Reserva 8 Anos Rum",
+          "price": 29.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/bacardi-reserva-8-anos-rum",
+          "first_seen": "2026-12-29T09:29:21.466723+00:00"
+        },
+        "bacardi-superior-rum-750ml": {
+          "name": "Bacardi Superior Rum 750ml",
+          "price": 14.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/bacardi-superior-rum-750ml",
+          "first_seen": "2026-12-29T09:29:21.466727+00:00"
+        },
+        "barrell-craft-spirits-gray-label-13-year-old-cask-strength-rum": {
+          "name": "Barrell Craft Spirits Gray Label 13 Year Old Cask Strength Rum",
+          "price": 254.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/barrell-craft-spirits-gray-label-13-year-old-cask-strength-rum",
+          "first_seen": "2026-12-29T09:29:21.466731+00:00"
+        },
+        "Black-Tot-Historic-Solera-Rum": {
+          "name": "Black Tot Historic Solera Rum",
+          "price": 89.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/Black-Tot-Historic-Solera-Rum",
+          "first_seen": "2026-12-29T09:29:21.466736+00:00"
+        },
+        "black-tot-master-blender-s-reserve-rum-2024-limited-edition": {
+          "name": "Black Tot Master Blender's Reserve Rum 2024 Limited Edition",
+          "price": 204.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/black-tot-master-blender-s-reserve-rum-2024-limited-edition",
+          "first_seen": "2026-12-29T09:29:21.466741+00:00"
+        },
+        "blackwell-jamaican-rum": {
+          "name": "Blackwell Jamaican Rum",
+          "price": 24.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/blackwell-jamaican-rum",
+          "first_seen": "2026-12-29T09:29:21.466746+00:00"
+        },
+        "botran-roaju-ron-de-guatemala": {
+          "name": "Botran Roaju Ron de Guatemala",
+          "price": 49.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/botran-roaju-ron-de-guatemala",
+          "first_seen": "2026-12-29T09:29:21.466751+00:00"
+        },
+        "brugal-1888-ron-gran-reserva-familiar": {
+          "name": "Brugal 1888 Ron Gran Reserva Familiar",
+          "price": 57.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/brugal-1888-ron-gran-reserva-familiar",
+          "first_seen": "2026-12-29T09:29:21.466756+00:00"
+        },
+        "brugal-anejo-rum": {
+          "name": "Brugal Anejo Rum",
+          "price": 21.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/brugal-anejo-rum",
+          "first_seen": "2026-12-29T09:29:21.466760+00:00"
+        },
+        "brugal-extra-viejo-rum": {
+          "name": "Brugal Extra Viejo Rum",
+          "price": 29.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/brugal-extra-viejo-rum",
+          "first_seen": "2026-12-29T09:29:21.466765+00:00"
+        },
+        "bumbu-the-original-rum": {
+          "name": "Bumbu The Original Rum",
+          "price": 34.99,
+          "url": "https://potomacwines.com/en-gb/product/spirits/rum/bumbu-the-original-rum",
+          "first_seen": "2026-12-29T09:29:21.466768+00:00"
         }
       }
     },
